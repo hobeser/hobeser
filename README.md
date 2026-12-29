@@ -10,9 +10,13 @@ I'm Onur, a primary school teacher and musician in Türkiye. I build simple soft
 A classroom platform for primary teachers, pupils and parents: daily plans, seating charts, smartboard activities, and a class garden where each pupil's tree grows with good behaviour.<br>
 *React, Laravel, MariaDB*
 
+[![Sınıf Haritası home page with grade levels and smartboard activities](sinif-haritasi.jpg)](https://sinifharitasi.com)
+
 **[Rafta](https://github.com/hobeser/rafta)** · open source, English and Turkish<br>
 Stock and till software for small shops with one or more branches.<br>
-*PHP, SQLite*
+*PHP, SQLite* · [Download v0.1.0](https://github.com/hobeser/rafta/releases/tag/v0.1.0)
+
+[![Rafta till screen with a three-item cart](rafta.png)](https://github.com/hobeser/rafta)
 
 ## How I work
 
