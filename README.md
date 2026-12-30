@@ -14,7 +14,7 @@ A classroom platform for primary teachers, pupils and parents: daily plans, seat
 
 **[Rafta](https://github.com/hobeser/rafta)** · open source, in five languages<br>
 Stock and till software for small shops with one or more branches.<br>
-*PHP, SQLite* · [Download v0.1.0](https://github.com/hobeser/rafta/releases/tag/v0.1.0)
+*PHP, SQLite* · [Download v0.2.0](https://github.com/hobeser/rafta/releases/tag/v0.2.0)
 
 [![Rafta till screen with a three-item cart](rafta.png)](https://github.com/hobeser/rafta)
 
