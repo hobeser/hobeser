@@ -20,7 +20,7 @@ Name picker, groups, timer and scores for the classroom board. One HTML file tha
 
 **[Rafta](https://github.com/hobeser/rafta)** · open source, in five languages<br>
 Stock and till software for small shops with one or more branches.<br>
-*PHP, SQLite* · [Download v0.2.0](https://github.com/hobeser/rafta/releases/tag/v0.2.0)
+*PHP, SQLite* · [Download v0.3.0](https://github.com/hobeser/rafta/releases/tag/v0.3.0)
 
 [![Rafta till screen with a three-item cart](rafta.png)](https://github.com/hobeser/rafta)
 
